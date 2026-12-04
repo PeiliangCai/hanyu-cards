@@ -62,7 +62,7 @@
     "@capacitor-community/text-to-speech": "^6.1.0",
     "@capacitor/app": "^7.1.0",
     "@capacitor/core": "^7.4.4",
-    "@capacitor/filesystem": "^7.1.9",
+    "@capacitor/filesystem": "^9.0.0",
     "@capacitor/haptics": "^7.0.2",
     "@capacitor/keyboard": "^7.0.3",
     "@capacitor/share": "^7.0.4",
